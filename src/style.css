@@ -265,6 +265,19 @@ figure{
   gap: 5px; /* Adjust spacing as needed */
 }
 
+.watercolor-grid figure {
+  margin: 0;
+  text-align: center;
+
+}
+
+.watercolor-grid img.watercolor {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  border-radius: 10px; /* Optional: rounded corners */
+} 
+
 /* from starry-knight page. when page is not in focus, the element with the id home is visable.  when a page class is in focus. all other pages are hidden, and home is also hidden.*/
  .page, .photo {
         display: none;
@@ -282,18 +295,7 @@ figure{
       }
 
 
-.watercolor-grid figure {
-  margin: 0;
-  text-align: center;
 
-}
-
-.watercolor-grid img.watercolor {
-  width: 100%;
-  height: auto;
-  max-width: 100%;
-  border-radius: 10px; /* Optional: rounded corners */
-}
 
 .grid3 {
   grid-template-columns: repeat(3, 1fr);

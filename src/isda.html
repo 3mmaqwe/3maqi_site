@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="images\isda_noboarder.png">
+    <title>Isda</title>
+    <link rel="preload" href="images/seamless-texture-green-watercolor.jpg" as="image">
+    <link href="style.css?v=initial" rel="stylesheet" type="text/css" media="all">
+    <!-- i have files that auto load for footer, header and sidebar, so that i can just change one file instead of manually change them across each page-->
+ 
+    <style>
+
+        /* all add this to the main style page later, for now using this for quicker edits */
+    .isda_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5px;
+}
+
+    .isda_grid > div {
+    background-color:var(--section-color);
+        border-radius: 25px;
+        padding: 5%;
+        border-style: double;
+        border-width: thick;
+        border-color: #4A5E4C;
+        display: flow-root;
+    }
+
+    .pfp{
+         
+    }
+    .about_isda{
+         grid-column: 2 / span 2;
+    }
+      
+    .gallery, .emotes, .coms {
+         grid-column: 1 / span 3;
+    }
+
+
+
+.art-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+}
+
+.art-grid figure {
+    margin: 0;
+}
+
+.art-grid img.IsdaArt {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+
+    </style>
+  </head>
+  <body>
+  
+<div id="header-container">
+<div class="header">
+    <img id="bannerisda" src="images/Isda_with_Zelda_flowers.png" title="Isda petting Zelda" alt="isda a goblin, petting a kitty named Zelda">
+    <img src="images/title.png" id="title_image" title="hand drawn title" alt="3maqi, welcome to my site :3">
+</div>
+
+  <nav id="desktop">
+   <ul>
+      <li><a href="/index.html">Home</a></li>
+       <li><a href="/devlog.html">Devlog</a></li>
+          <li><a href="/todo.html">To-Do-List</a></li>
+          <li><a href="/journal.html">Journal</a></li>
+          <li><a href="/art.html">Art</a></li>
+           <li><a href="/photo.html">Photography</a></li>
+          <li><a href="/Links.html">Links</a></li>
+          <li><a href="/a/drawbox.html">Drawbox</a></li>
+          <li><a href="/isda.html">About Isda</a></li>
+          <li><a href="/minecraft/index.html"> Minecraft Blog</a></li> 
+       </ul>    
+  </nav>
+ 
+ <!-- this button appears when changing to mobile navigation-->
+  <!-- i used this guide: https://www.w3schools.com/howto/howto_js_collapsible.asp-->
+  <button class="collapsible">Menu</button>
+  <nav id="mobile">
+   <ul>
+      <li><a href="/index.html">Home</a></li>
+       <li><a href="/devlog.html">Devlog</a></li>
+          <li><a href="/todo.html">To-Do-List</a></li>
+          <li><a href="/journal.html">Journal</a></li>
+          <li><a href="/art.html">Art</a></li>
+          <li><a href="/photo.html">Photography</a></li>
+          <li><a href="/Links.html">Links</a></li>
+          <li><a href="/a/drawbox.html">Drawbox</a></li>
+          <li><a href="/isda.html">About Isda</a></li>
+       <li><a href="/minecraft/index.html">Minecraft Blog</a></li>
+       </ul>    
+  </nav>
+</div><!--header end-->
+   
+  <div class="row main_large">
+    <br>
+    <div class="isda_grid">
+     <div class="pfp">
+        <h1>Isda Xamuilx</h1>
+         <img id="profile_pic" src='images/isda/2026_profile.png' title="isda drawing i made in 2026" alt="Drawing of 3maqi, a goblin"/>
+     </div>
+     
+     <div class="about_isda">
+        <h2>About</h2>
+        <hr>
+         <p>Isda is a DnD character I made in 2023, which become my self-insert/ persona art! I really havent had any oc's for a long time, so having one again is very fun :). Shes goblin,
+            and (sometimes) part Angel - depending on the setting. Her ears are very floppy compared to other goblins. She is also a bit taller then other goblins because of her angel blood. She has olive green skin, with blue eyes, and blond hair that
+            fades to orange at the end.  She likes to wear gold jewerly.
+            </p>
+        <p>Since Isda is my goblinsona / persona, she doesn't have much lore, beyond what I roughly made for her DND backstory. Mainly she is just a self-insert for myself. I actually forgot I had
+            made her part angel until I went back to look at her character sheet. 
+        </p>
+        
+        <h3>DND Lore</h3>
+        <p>this is the lore I wrote in her character sheet:</p>
+        <p>Isda Xamuilx is a blessed child of the god: Yris, God of Knowledge.  She was born from Yris, and lives to serve Yris and their temple. Her father is a goblin, named Rrisuth, who also lives in the temple.
+         Her city is protecting by magical barrier maintained by Yris. When she came of age she was tasked by Yris to leave her city and help the duchy of Aldridge by stopping the growth of chaos.
+         In doing so she left the magically protecting barrier - and is unable to return until the chaos affecting Aldridge has been stopped. Her Class is Cleric</p>
+         <p><a href="isda_lore\IsdaXamuilx_Roll20Characters.pdf">PDF DND Character Sheet</a></p>
+     </div>
+
+    <div class="gallery">
+        <h2>Art Of Isda</h2>
+        <hr>
+        <p>All art below is made by me!</p>
+        <div class="art-grid">
+              <figure><img loading="lazy"  class="IsdaArt" src="images\isda\2026_profile.png"><figcaption>pfp 2026</figcaption></figure>
+              <figure><img loading="lazy"  class="IsdaArt" src="images\isda_noboarder.png"><figcaption>Isda favicon 2025</figcaption></figure>
+              <figure><img loading="lazy"   class="IsdaArt" src="images\Isda_with_Zelda_flowers.png"><figcaption>Isda with zelda 2025</figcaption></figure>
+              <figure><img loading="lazy"   class="IsdaArt" src="images\profile_pic.png"><figcaption>Isda jacket pfp 2023</figcaption></figure>
+              <figure><img loading="lazy"   class="IsdaArt" src="images\isda_2023.png"><figcaption>Isda DND character art 2023</figcaption></figure>
+              <figure><img loading="lazy"   class="IsdaArt" src="images\isda_animeFilter.png"><figcaption>What if Isda was a 2000's anime character 2026</figcaption></figure>
+              <figure><img loading="lazy"  class="IsdaArt" src="images\furryart\isda.JPEG"><figcaption>Watercolor of Isda, this took me about a week :O 2025</figcaption></figure>
+              <figure><img loading="lazy"  class="IsdaArt" src="images\figure_drawing\2026\Stickers.JPEG"><figcaption>Stickers I worked on at platform studios! 2026</figcaption></figure>
+              <figure><img loading="lazy"  class="IsdaArt" src="images\isda\tracksuit_isda_2025.png"><figcaption>I like the body but not the face haha.</figcaption></figure>   
+              <figure><img loading="lazy"  class="IsdaArt" src="images\screenshots\swag_isda.png"><figcaption>Drawbox art of isda</figcaption></figure>   
+              <figure><img loading="lazy"  class="IsdaArt" src="images\isda\highlighter_1.jpg"><figcaption>Work doodle</figcaption></figure>   
+              <figure><img loading="lazy"  class="IsdaArt" src="images\isda\highlighter_2.jpg"><figcaption>Work doodle on a cup</figcaption></figure>
+              <figure><img loading="lazy" class="IsdaArt" src="images\isda\isda_angel.jpg"><figcaption>First Drawing of isda, for my 2023 dnd game</figcaption></figure>    
+        </div>
+        
+     </div>
+
+     <div class="emotes">
+        <h2>Isda Emotes</h2>
+        <p>these are emotes I made to use in discord!</p>
+         <div class="art-grid">
+            <figure><img loading="lazy"  class="IsdaArt" src="images\isda\isda_butt.png"><figcaption>isda butt</figcaption></figure>   
+            <figure><img loading="lazy"  class="IsdaArt" src="images\isda\isda_Smug.png"><figcaption>isda Smug</figcaption></figure> 
+            <figure><img loading="lazy"  class="IsdaArt" src="images\isda\isda_cig.png"><figcaption>isda smoking a cig</figcaption></figure>   
+            </div>
+
+     </div>
+
+     <div class="coms">
+        <h2>isda Commissions</h2>
+<p>theses are commisssions and gift art Ive gotten!</p>
+        <div class="art-grid">
+             <figure><img loading="lazy"  class="IsdaArt" src="images\isda\IsdaByCasey.png"><figcaption>Art done by my friend Casey 2026</figcaption></figure>
+             <figure><img loading="lazy" class="IsdaArt" src="images\isda\emmaline2.png"><figcaption>By: <a href="https://www.instagram.com/jankapnoc/">@jankapnoc</a> 2026</figcaption></figure>
+            <figure><img loading="lazy" class="IsdaArt" src="images\isda\isda_and_friends.png"><figcaption>Isda and Friends, by my friend finn 2026</figcaption></figure>
+        </div>
+     </div>
+
+    </div>
+</div>
+
+
+<!-- footer -->
+<div id="footer-container">
+<footer>
+    <p> - <span id="date">Page last updated: </span> - <wbr><a href="mailto:emma@3maqi.art">Email Me!</a> - <a href="https://3maqi.atabook.org/">sign my guestbook!</a></p>
+     <p><small>Site Founded: Apr 22, 2025</small></p>
+    </footer>
+    <noscript>Your browser does not support JavaScript!</noscript>
+</div><!--footer container end-->
+  <!-- moved my scripts to its own file -->
+
+  <script src="loadComponents.js"></script>
+  </body>
+</html>
+
+
+
+
+
+
